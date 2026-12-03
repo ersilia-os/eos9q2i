@@ -1,6 +1,6 @@
 # Mol-JEPA: A multimodal Joint Embedding Predictive Architecture for Molecules
 
-Multimodal joint-embedding predictive architecture that turns a SMILES string into a 512-dimensional embedding carrying predicted biological, phenotypic and quantum context, pretrained by modality masking over 4.69 M compounds.
+Multimodal joint-embedding predictive architecture that turns a SMILES string into a 512-dimensional embedding carrying predicted biological, phenotypic and quantum context, pretrained by modality masking over 4.66 M compounds.
 
 This model was incorporated on 2026-09-02.
 Last packaged on 2026-11-25.
