@@ -1,0 +1,70 @@
+{
+  "eos_id": "eos9q2i",
+  "slug": "mol-jepa",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "pointers_only",
+  "caveat": "The dataset was changed on Hugging Face in November 2026, after the paper. It now has 4,663,780 molecules; the paper says 4.66 million. Most molecules have only some of the data types.",
+  "licence_note": "The Hugging Face page says CC BY-NC 4.0. The sources keep their own terms (ChEMBL CC BY-SA 3.0, Enamine REAL terms).",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "mol-jepa-dataset",
+      "status": "pointer",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "Mol-JEPA dataset: ChEMBL, TDC, PubChem PCBA, nabla2DFT and Enamine REAL molecules, with measured and computed data",
+      "n_compounds": 4663780,
+      "label_type": "none",
+      "reason_code": "too_large",
+      "reason": "243 GB on Hugging Face.",
+      "dataset_url": "https://huggingface.co/datasets/Flogrammer/Mol-JEPA-dataset",
+      "data_license": "CC-BY-NC-4.0",
+      "data_license_source": "https://huggingface.co/datasets/Flogrammer/Mol-JEPA-dataset",
+      "data_license_basis": "deposit-metadata",
+      "evidence": "arXiv 2608.22642, section 3.1 and table 1; the README of Boehringer-Ingelheim/mol-jepa links this dataset. Rows of metadata.csv counted on 2026-12-24.",
+      "confidence": "medium",
+      "note": "Two of the data types, CLOOME and ChemGPT, were not used for these weights (Hugging Face model card). The model learns to predict hidden data types (bioactivity, descriptors, quantum properties, embeddings of other models), so there is no single label. The same weights are used in eos8nyg."
+    }
+  ],
+  "approvals": [
+    {
+      "gate": "data",
+      "decision": "pointer only",
+      "by": "GemmaTuron",
+      "date": "2026-12-02",
+      "note": "Mol-JEPA row copied from eos8nyg"
+    },
+    {
+      "gate": "mapping",
+      "decision": "ok",
+      "by": "GemmaTuron",
+      "date": "2026-12-02"
+    },
+    {
+      "gate": "licence",
+      "decision": "CC-BY-NC-4.0",
+      "by": "GemmaTuron",
+      "date": "2026-12-02"
+    },
+    {
+      "gate": "bucket",
+      "decision": "public",
+      "by": "GemmaTuron",
+      "date": "2026-12-02"
+    },
+    {
+      "gate": "upload",
+      "decision": "upload",
+      "by": "GemmaTuron",
+      "date": "2026-12-02"
+    }
+  ],
+  "migration": {
+    "from": "December 2026 record (training_data.json with provenance table)",
+    "collected": "December 2026",
+    "converted": "2026-12-24"
+  }
+}
